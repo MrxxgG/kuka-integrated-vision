@@ -5,6 +5,8 @@ C++-Anwendung unter Linux, die einen KUKA-Industrieroboter (KR 6 R900 sixx) kame
 Hochschulprojekt an der Hochschule Bielefeld (HSBI), 10/2025 – 04/2026.
 
 ![KUKA Integrated Vision](kuka_code.jpeg)
+https://lnkd.in/p/euUkt2JY
+
 
 ## Funktionen
 
